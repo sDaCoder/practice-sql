@@ -1,0 +1,8 @@
+services:
+  db:
+    image: mysql:latest
+    environment:
+      - MYSQL_ROOT_PASSWORD=root_suprava
+      - MYSQL_DATABASE=suprava_db
+    ports:
+      - 3307:3306
