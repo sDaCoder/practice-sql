@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/1211_leetcode.sql" value="3ff40463-db38-48ab-a594-b27f1312bda1" />
+    <file url="file://$PROJECT_DIR$/1633-leetcode.sql" value="3ff40463-db38-48ab-a594-b27f1312bda1" />
     <file url="file://$PROJECT_DIR$/leetcode-175.sql" value="8ac7128f-f00c-4139-9bd0-b3e2bbd03953" />
     <file url="file://$PROJECT_DIR$/leetcode-176.sql" value="8ac7128f-f00c-4139-9bd0-b3e2bbd03953" />
+    <file url="file://$PROJECT_DIR$/leetcode-178.sql" value="3ff40463-db38-48ab-a594-b27f1312bda1" />
+    <file url="file://$PROJECT_DIR$/leetcode-182.sql" value="3ff40463-db38-48ab-a594-b27f1312bda1" />
     <file url="file://$PROJECT_DIR$/leetcode-577.sql" value="8ac7128f-f00c-4139-9bd0-b3e2bbd03953" />
-    <file url="file://$PROJECT_DIR$/leetcode_472.sql" value="8ac7128f-f00c-4139-9bd0-b3e2bbd03953" />
+    <file url="file://$PROJECT_DIR$/leetcode_472.sql" value="3ff40463-db38-48ab-a594-b27f1312bda1" />
     <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/8ac7128f-f00c-4139-9bd0-b3e2bbd03953/console.sql" value="8ac7128f-f00c-4139-9bd0-b3e2bbd03953" />
   </component>
 </project>
